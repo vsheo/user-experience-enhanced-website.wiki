@@ -1,7 +1,9 @@
 ### Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten
 Client-side JavaScript gebeurt in de browser van de gebruiker. Dit kan gebruikt worden voor gedrag op je website, zoals een klik op een button, of om het devault gedrag van de browser te blokkeren en in plaats daarvan iets anders te doen.
+[voorbeeld client side javascript](https://github.com/vsheo/user-experience-enhanced-website/blob/a1b0d7dbfbdfc945333f1781c0299ab4fc535cef/public/scripts/main.js#L108-L129)
 
 Server-side JavaScript wordt gebruikt om de server op te zetten, zoals het maken van routes voor elke webpagina, het ophalen van data uit de database en het meegeven van data aan een route/webpagina.
+[voorbeeld server side javascript](https://github.com/vsheo/user-experience-enhanced-website/blob/a1b0d7dbfbdfc945333f1781c0299ab4fc535cef/server.js#L17-L32)
 
 
 ### Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen
@@ -13,14 +15,22 @@ Voor server-side gebruik ik eerst {{ data | json }} om te controleren of de data
 ### Ik kan GET en POST routes aanmaken en request parameters gebruiken 
 Ik kan GET en POST routes maken en ik kan data via een link of een formulier doorsturen naar de server. Met request.params kan ik de data ophalen en gebruiken, Bijvoorbeeld om een POST te doen of specifieke data op te halen
 
+[voorbeeld get route](https://github.com/vsheo/user-experience-enhanced-website/blob/a1b0d7dbfbdfc945333f1781c0299ab4fc535cef/server.js#L83-L104)
+
+[voorbeeld post route](https://github.com/vsheo/user-experience-enhanced-website/blob/a1b0d7dbfbdfc945333f1781c0299ab4fc535cef/server.js#L36-L78)
+
 
 ### Ik kan server-side JSON data fetchen uit een REST API
 ik kan routes maken in een node project waar ik data fetch van directus
 
+[voorbeeld server side fetch](https://github.com/vsheo/user-experience-enhanced-website/blob/a1b0d7dbfbdfc945333f1781c0299ab4fc535cef/server.js#L20-L21)
+
 
 ### Ik kan data uit een REST API filteren of sorteren
 Ik weet hoe ik een fetch URL kan schrijven met parameters, zodat ik alleen de data ophaal die ik nodig heb en zo minder onnodige data binnenhaal in met een fetch.
- 
+
+[fetch url waar ik filter en sort](https://fdnd-agency.directus.app/items/milledoni_products/?fields=id,slug,name,image,tags,img.id,img.height,img.width,img.type&sort=id)
+
 
 ### Ik snap wat het async keyword doet in JavaScript code
 async betekent dat je await kunt gebruiken om te wachten totdat bijvoorbeeld een fetch helemaal klaar is, en daarna verder kunt gaan met de volgende regel code.
@@ -32,6 +42,7 @@ try/catch wordt gebruikt om code uit te voeren, en in geval van een fout geef je
 
 ### Ik kan met een client-side fetch een werkend formulier verrijken
 Dit heb ik gedaan door het standaardgedrag van de browser te blokkeren met event.preventDefault en een loading animatie te tonen. Daarna stuur ik de data via fetch naar de server. Zodra de server heeft gereageerd, werk ik de DOM bij met de nieuwe gegevens die ik van de server krijg, zodat de gebruiker de verwerkte informatie direct ziet zonder de pagina te verversen
+[voorbeeld](https://github.com/vsheo/user-experience-enhanced-website?tab=readme-ov-file#client-side-fetch)
 
 
 ### Ik kan multi-page en single-page view transitions inzetten en aanpassen
@@ -40,8 +51,8 @@ Dit heb ik gedaan door het standaardgedrag van de browser te blokkeren met event
 
 
 ### Ik kan verschillende manieren van responsive images uitleggen en toepassen
-- Een img element met inline height en width voorkomt een layout shift als de afbeeldingen pas later ingeladen worden.
-- Met het picture element kan ik meerdere image formats aanbieden. Als de browser de eertse niet ondersteunt dan neemt het de volgende source in de picture element
+- Een img element met inline height en width voorkomt een layout shift als de afbeeldingen pas later ingeladen worden. [voorbeeld](https://github.com/vsheo/user-experience-enhanced-website/blob/a1b0d7dbfbdfc945333f1781c0299ab4fc535cef/views/partials/article-gift.liquid#L31)
+- Met het picture element kan ik meerdere image formats aanbieden. Als de browser de eertse niet ondersteunt dan neemt het de volgende source in de picture element. [voorbeeld](https://github.com/vsheo/user-experience-enhanced-website/blob/a1b0d7dbfbdfc945333f1781c0299ab4fc535cef/views/partials/article-gift.liquid#L10-L14)
  
 
 ### Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen
@@ -51,7 +62,7 @@ Image elements do not have explicit height and width: Dit heb ik opgelost door i
 
 Daarnaast voorkom ik hiermee grote layout shifts, omdat de ruimte voor de afbeelding al is gereserveerd voordat de afbeelding geladen wordt
 
-De andere resultaten heb ik onderzocht en gedocumenteerd in deze wiki. Ik heb ze niet toegepast in mijn eigen website
+De andere resultaten heb ik onderzocht en gedocumenteerd in [deze wiki](https://github.com/vsheo/performance-audit/wiki/Performance-Audit). Ik heb ze nog niet toegepast in mijn eigen website
 
 
 ### Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement
@@ -77,9 +88,11 @@ In JavaScript gebruik ik if statements, als de browser het niet ondersteunt, wor
 ### Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop
 Promises is een onderdeel van async functies en zorgt ervoor dat je code wacht totdat de vorige regel code klaar is, voordat het verder gaat.
 De rest van deze concepten ken ik nog niet.
- 
+
+
 ### Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen
 Dit kan ik nog niet, ik ben er nog niet mee bezig geweest
+
 
 ### Ik weet hoe ik formulieren pro-actief kan valideren met client-side code
 Ik weet dat de browser meldingen kan geven als iets succesvol is toegevoegd aan een lijst, of juist niet. Ik heb dit nog niet toegepast op mijn website.
@@ -87,27 +100,33 @@ Ik weet dat de browser meldingen kan geven als iets succesvol is toegevoegd aan 
 ## Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf
 De eerste regel van ARIA is: schrijf goede semantische HTML, zodat je zo min mogelijk of helemaal geen ARIA-labels nodig hebt
 
+
 ### Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen
 layout shift is iets dat gebeurt wanneer je layout veranderd wanneer je pagina al geladen is.
-bijvoorbeeld wanneer een afbeelding later op beeld komt, waardoor de layout plotseling veranderd
+bijvoorbeeld wanneer een afbeelding later op beeld komt, waardoor de layout plotseling veranderd. dit kan je voorkomen door inline css te schrijven voor height en width zodat de browser plaats kan reserveren voor de images.
+
 
 ### Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren
 - Core Web Vitals is iets dat Google heeft bedacht om de performance van websites te meten
 - Om snel een beeld te krijgen van jouw website performance kun je een Lighthouse test doen. Als je meer details wilt weten, kun je een WebPageTest doen, en als je data wilt van hoe de website voor meerdere gebruikers werkt, kun je een PageSpeed test doen
 - Door de test te doen, kun je met de kleuren al zien of iets verbeterd moet worden. Groen is "passed", rood is "failed" en grijs is iets dat niet getest kon worden
  
+
 ### Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen
 Perceived performance kan je website sneller laten voelen dan het is, door bijvoorbeeld een loader te tonen wanneer iets bezig is
+[Dit is een client side fetch](https://github.com/vsheo/user-experience-enhanced-website/tree/main?tab=readme-ov-file#client-side-fetch) die een loader laat zien wanneer een cadeau toegeveogd wordt aan een lijst
 
 
 ### Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren
 Dit betekent dat ik met HTML alleen al een UI state heb die de gebruiker feedback geeft op zijn interacties met de website, en daarna verbeteringen maak met CSS en JavaScript.
 
 ### Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen
+ik ben hiermee bezeig te oefenen bij de deeltaak progressive enhancement
 
 
 ### Ik kan scroll-driven animations inzetten om de UI beter te maken
 Ik heb een scroll driven animatie gemaakt voor de header. Bij een scroll naar beneden gaat de header uit het scherm, en bij een scroll naar boven komt deze terug. Hierdoor is er meer ruimte op het scherm voor de content. Als de gebruiker de header weer nodig heeft, komt deze makkelijk terug. Voor mobiel is dit heel handig, omdat het scherm klein is, en als de gebruiker ver onderaan is, hoeft hij niet helemaal naar boven te scrollen om de header terug te vinden.
+[scroll event listener](https://github.com/vsheo/user-experience-enhanced-website/blob/a1b0d7dbfbdfc945333f1781c0299ab4fc535cef/public/scripts/main.js#L108-L129)
 
 
 ### Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS
